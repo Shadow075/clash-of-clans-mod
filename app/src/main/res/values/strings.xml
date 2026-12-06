@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoC Timers</string>
+    <string name="widget_name">Таймеры Clash of Clans</string>
+    <string name="widget_refresh">Обновить виджет</string>
+    <string name="widget_no_timers">Нет активных улучшений. Нажмите, чтобы добавить.</string>
+    <string name="notification_channel_name">Завершение улучшений</string>
+    <string name="notification_channel_desc">Уведомления о завершении строек и исследований в Clash of Clans</string>
+</resources>
